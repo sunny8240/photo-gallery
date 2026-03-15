@@ -79,13 +79,6 @@ Favourite photo IDs are stored in **localStorage**, ensuring favourites remain s
 
 ---
 
-##  Demo Video
-
-Screen recording explaining the implementation:
-
-
-
----
 
 ## 👨 Author
 
